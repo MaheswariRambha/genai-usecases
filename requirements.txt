@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+langchain
+langchain_google_vertexai
+python-dotenv 
+pandas 
+plotly
+langgraph
+vertexai
+mermaid==0.1.0
+
+
